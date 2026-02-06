@@ -1,0 +1,58 @@
+docker compose up --build
+
+To run in the background (detached mode) instead:
+docker compose up -d --build
+
+docker exec -it OMS bash
+docker exec -it OMS-kafka bash
+docker exec -it OMS-akhq bash
+
+
+See running containers:
+docker ps
+
+Stop everything:
+docker compose down
+
+Stop and remove volumes (clears Kafka data):
+docker compose down -v
+
+View logs of your app only:
+docker logs -f OMS
+
+
+# Compile everything first (if not already)
+mvn compile
+
+# Run your main class (replace with your actual fully qualified name)
+mvn exec:java -Dexec.mainClass=org.example.Main
+
+# Or run a different class
+mvn exec:java -Dexec.mainClass=com.yourpackage.YourOtherClass
+
+# Or run with additional arguments
+mvn exec:java -Dexec.mainClass=org.example.Main -Dexec.args="arg1 arg2"
+
+Run all tests:
+mvn test
+Run just this specific test class:
+mvn test -Dtest=SimpleCalculatorTest
+Run the specific method:
+mvn test -Dtest=SimpleCalculatorTest#testAdd
+
+
+
+
+//////////////last modified
+# Clean build
+docker compose down
+docker system prune -a
+
+# Build with no cache
+docker compose build --no-cache
+
+# Or directly
+docker build -t oms-app .
+
+# Run
+docker compose up -d

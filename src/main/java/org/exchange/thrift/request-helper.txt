@@ -1,0 +1,31 @@
+Request :
+endpoint :
+------------------------------------------------
+PLACE_ORDER
+        String data = "data :" +
+                " {\"orderId\" : \"0\" " +
+                ",\"userId\" : \"0\" " +
+                ",\"symbol\" : \"BTC\" " +
+                ",\"side\" : \"BUY\" " +
+                ",\"type\" : \"LIMIT\" ," +
+                "\"price\" : \"10.0001\"," +
+                "\"quantity\" : \"20.0001\"," +
+                "}";
+
+
+
+
+
+-----------------------------------------------
+CANCEL_ORDER
+CANCEL_ALL_ORDER
+
+ADD_SYMBOL
+
+
+------------------------------------------
+
+data : {
+username : "bitbit" ,
+password : "hasshedpassword"
+}

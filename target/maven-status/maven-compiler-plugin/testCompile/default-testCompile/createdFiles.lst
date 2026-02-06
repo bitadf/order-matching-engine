@@ -1,0 +1,4 @@
+org\exchange\core\OrderBookTest.class
+org\exchange\core\MarketTest.class
+org\exchange\disruptor\DisruptorConfigTest.class
+org\exchange\kafka\KafkaOrderEventProducerTest.class

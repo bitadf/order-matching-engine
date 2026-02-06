@@ -1,0 +1,18 @@
+-------------------------------------------------------------------------------
+Test set: org.exchange.disruptor.DisruptorConfigTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.030 s <<< FAILURE! -- in org.exchange.disruptor.DisruptorConfigTest
+org.exchange.disruptor.DisruptorConfigTest.publish4Market4Limit8Place -- Time elapsed: 0.027 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "java.lang.Long.longValue()" because "sequence" is null
+	at org.exchange.disruptor.model.OrderEvent.<init>(OrderEvent.java:12)
+	at org.exchange.disruptor.OrderEventFactory.newInstance(OrderEventFactory.java:15)
+	at org.exchange.disruptor.OrderEventFactory.newInstance(OrderEventFactory.java:12)
+	at com.lmax.disruptor.RingBufferFields.fill(RingBuffer.java:68)
+	at com.lmax.disruptor.RingBufferFields.<init>(RingBuffer.java:61)
+	at com.lmax.disruptor.RingBuffer.<init>(RingBuffer.java:110)
+	at com.lmax.disruptor.RingBuffer.createMultiProducer(RingBuffer.java:131)
+	at com.lmax.disruptor.RingBuffer.create(RingBuffer.java:207)
+	at com.lmax.disruptor.dsl.Disruptor.<init>(Disruptor.java:100)
+	at org.exchange.disruptor.DisruptorConfig.setDisruptor(DisruptorConfig.java:27)
+	at org.exchange.disruptor.DisruptorConfigTest.publish4Market4Limit8Place(DisruptorConfigTest.java:90)
+

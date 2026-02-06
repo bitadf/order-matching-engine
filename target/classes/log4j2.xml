@@ -1,0 +1,13 @@
+<Configuration>
+    <Loggers>
+
+        <Logger name="org.apache.kafka.common.config.AbstractConfig" level="warn"/>
+        <Logger name="org.apache.kafka.clients" level="warn"/>
+        <Logger name="org.apache.kafka.common.metrics" level="warn"/>
+
+        <Root level="info">
+            <AppenderRef ref="Console"/>
+        </Root>
+
+    </Loggers>
+</Configuration>
